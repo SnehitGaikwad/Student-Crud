@@ -1,9 +1,0 @@
-{
-  "students": [
-    { "id": 1, "name": "Aarav Patil", "email": "aarav@gmail.com", "course": "React JS", "city": "Pune", "fees": 15000 },
-    { "id": 2, "name": "Sneha Kulkarni", "email": "sneha@gmail.com", "course": "Next JS", "city": "Mumbai", "fees": 18000 },
-    { "id": 3, "name": "Rohan Deshmukh", "email": "rohan@gmail.com", "course": "MERN Stack", "city": "Nashik", "fees": 25000 },
-    { "id": 4, "name": "Priya Jadhav", "email": "priya@gmail.com", "course": "React JS", "city": "Ahilyanagar", "fees": 15000 },
-    { "id": 5, "name": "Omkar Shinde", "email": "omkar@gmail.com", "course": "Python", "city": "Nagpur", "fees": 12000 }
-  ]
-}
